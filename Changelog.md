@@ -1,4 +1,3 @@
-# Changelog
 * version 1.0.0: Updated some build plugins and added initial support for [Flyway](//github.com/flyway/flyway). Otherwise equal to v. 1.0-RC1
 * version 1.0-RC1: Fixed issue #8. InitializationPlugins will now be provided with a connection that will not be closed before the end of the test execution. Thanks to [@victornoel](//github.com/victornoel)
 * version 0.9: improved logging as per request by @Gaibhne. Also updated H2 and SLF4J dependencies
