@@ -1,3 +1,3 @@
 Documentation 
-* [Overview of features](features)
+* [Overview of features](Features)
 * [Changelog](changelog)
