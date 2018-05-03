@@ -1,3 +1,3 @@
-Welcome to the embedded-db-junit wiki!
-* [[Changelog](changelog)] 
+Documentation 
 * [Overview of features](features)
+* [Changelog](changelog)
