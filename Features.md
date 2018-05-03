@@ -3,7 +3,7 @@
 @Rule
 public final EmbeddedDatabaseRule dbRule = EmbeddedDatabaseRule
                                         .builder() // defaults to using the H2 engine
-                                        .withMode(EmbeddedDatabaseRule.CompatibilityMode.Oracle)
+                                        .withMode(CompatibilityMode.Oracle) // defaults to none if not specified
                                         .withInitialSql("CREATE TABLE Customer(id INTEGER PRIMARY KEY, name VARCHAR(512)); "
                                                         + "INSERT INTO CUSTOMER(id, name) VALUES (1, 'John Doe')")
                                         .build();
